@@ -1,0 +1,22 @@
+{
+  "name": "remotion-ui-demo-recreation-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "36-second Remotion UI website promo recreation",
+  "scripts": {
+    "studio": "remotion studio",
+    "start": "remotion studio",
+    "render": "remotion render src/index.ts UIWebsitePromo out/final-render.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.503",
+    "remotion": "4.0.503",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.10",
+    "@types/react-dom": "19.1.7",
+    "typescript": "5.9.2"
+  }
+}
